@@ -1,1284 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T15:56:20.601Z",
+  "lastUpdated": "2026-12-29T14:46:32.059Z",
   "events": [
-    {
-      "id": 10023,
-      "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "date": "Mon, 21 Dec 2026 14:35:30 GM",
-      "source": "CNBC Markets",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10024,
-      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-      "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "date": "Mon, 21 Dec 2026 14:18:00 GM",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10025,
-      "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-      "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "date": "Mon, 21 Dec 2026 13:04:00 GM",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10026,
-      "title": "Look past the Santa Claus rally. Here’s where two Wall Street strategists see buying opportunities for 2027.",
-      "url": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-      "date": "Mon, 21 Dec 2026 12:24:00 GM",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "us",
-      "step": 10,
-      "summary": "A Santa Claus rally may be underway, but investors need to be thinking ahead to the companies they really need for their portfolios to perform.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10027,
-      "title": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-      "url": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "date": "Mon, 21 Dec 2026 12:24:00 GM",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "The market maker attributed stronger underlying fundamentals and more favorable valuations to the bullish outlook.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10028,
-      "title": "Blue Dolphin Energy Company: Watch Cash Flow As Loan Defaults Remain A Risk",
-      "url": "https://seekingalpha.com/article/4979413-blue-dolphin-energy-company-high-risk-and-high-reward?source=feed_all_articles",
-      "date": "Mon, 21 Dec 2026 09:30:18 -0500",
-      "source": "Seeking Alpha",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10029,
-      "title": "How To Think About The Robotics Market",
-      "url": "https://seekingalpha.com/article/4979258-how-to-think-about-robotics-market?source=feed_all_articles",
-      "date": "Mon, 21 Dec 2026 09:30:00 -0500",
-      "source": "Seeking Alpha",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10030,
-      "title": "Micron's Earnings Confirm The Cycle Isn't Over Yet",
-      "url": "https://seekingalpha.com/article/4979359-microns-earnings-confirm-the-cycle-isnt-over-yet?source=feed_all_articles",
-      "date": "Mon, 21 Dec 2026 09:30:00 -0500",
-      "source": "Seeking Alpha",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10031,
-      "title": "M&T Bank: A Great Candidate For Long-Term Dividend Growth Investors",
-      "url": "https://seekingalpha.com/article/4979414-mt-bank-great-candidate-long-term-dividend-growth-investors?source=feed_all_articles",
-      "date": "Mon, 21 Dec 2026 09:30:00 -0500",
-      "source": "Seeking Alpha",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10032,
-      "title": "We Musn't Lose Our Rights Just Because Joy Behar Can Scream",
-      "url": "https://www.realclearmarkets.com/regulation/links/we-musnt-lose-our-rights-just-because-joy-behar-can-scream-2026-12-21",
-      "date": "Mon, 21 Dec 2026 04:40:00 -0600",
-      "source": "RealClearMarkets",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 10,
-      "summary": "Rob Smith, RCM \n Have you seen the new edition of Webster’s Dictionary? Under the word P-R-E-S-C-I-E-N-T, you will see my picture.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10033,
-      "title": "Trump Nvidia Moves More Crony Than Capitalism",
-      "url": "https://www.realclearmarkets.com/capitalism-free-markets/links/trump-nvidia-moves-more-crony-than-capitalism-2026-12-21",
-      "date": "Mon, 21 Dec 2026 04:27:08 -0600",
-      "source": "RealClearMarkets",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 17,
-      "summary": "Charles Gasparino, New York Post \n Some might point to the Nvidia scandal to make a case that capitalism has failed, but step back and you realize that our system, when left alone, does just fine.",
-      "dalioConnection": "Auto-tagged to Step 17. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10034,
-      "title": "Lutnick Made the Chips' Scandal Even Worse",
-      "url": "https://www.realclearmarkets.com/trade-tariffs/links/lutnick-made-the-chips-scandal-even-worse-2026-12-21",
-      "date": "Mon, 21 Dec 2026 04:27:08 -0600",
-      "source": "RealClearMarkets",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 17,
-      "summary": "Michael Hiltzik, Los Angeles Times \n Here's a case for why.",
-      "dalioConnection": "Auto-tagged to Step 17. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10035,
-      "title": "A Loneliness Epidemic In Japan Has Led To Company Robot Surge",
-      "url": "https://www.realclearmarkets.com/technology/links/a-loneliness-epidemic-in-japan-has-led-to-company-robot-surge-2026-12-21",
-      "date": "Mon, 21 Dec 2026 04:27:09 -0600",
-      "source": "RealClearMarkets",
-      "sourceType": "geopolitical",
-      "region": "japan",
-      "step": 10,
-      "summary": "Chas Newkey-Burden, The Week \n The latest answer to Japan’s loneliness epidemic isn’t closer neighbours, more family visits or even a dating agency; it’s AI-powered companion robots. These little...",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10036,
-      "title": "SCOOP: OpenAI, Anthropic float multi-million dollar deals for unreleased frontier AI",
-      "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
-      "date": "Mon, 21 Dec 2026 13:45:22 +0000",
-      "source": "Axios",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 2,
-      "summary": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told Axios.\n\nSome potential partnerships involved discussions of nine-figure deals, though deal structures are bespoke and vary based on the partner and usage, the sources said.\n\nDriving the news: OpenAI is ",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10037,
-      "title": "Some adults may need more measles protection",
-      "url": "https://www.axios.com/2026/12/21/measles-vaccines-adults-protection",
-      "date": "Mon, 21 Dec 2026 10:30:05 +0000",
-      "source": "Axios",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 1,
-      "summary": "As measles rebounds and infects thousands of people across the country, public health experts are encouraging some adults to consider getting another shot of the MMR vaccine. \nWhy it matters: Adults who were vaccinated early in their lives may not be as protected against the virus as they think, adding to its risk — and inconvenience — as caseloads grow.\n\nDriving the news: The 2026 measles caseloa",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10038,
-      "title": "Behind the Curtain: How to spread American wealth",
-      "url": "https://www.axios.com/2026/12/21/spread-wealth-stocks-trump-accounts",
-      "date": "Mon, 21 Dec 2026 10:29:14 +0000",
-      "source": "Axios",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 1,
-      "summary": "U.S. workers are taking home the smallest share of the wealth they helped create in nearly 80 years of records — a brutal economic reality shaping the early days of the 2028 election.\n\nVice President Vance, articulating his worldview ahead of a possible '28 run, argues a revolution might unfold if this gap isn't meaningfully narrowed. He joins Democrats in decrying the concentration of wealth amon",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10039,
-      "title": "Exclusive poll: El-Sayed, Vance top college students' '28 picks",
-      "url": "https://www.axios.com/2026/12/21/students-2028-poll-el-sayed-vance",
-      "date": "Mon, 21 Dec 2026 10:00:04 +0000",
-      "source": "Axios",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 1,
-      "summary": "Michigan Sen.-elect Abdul El-Sayed is college students' top pick for the 2028 Democratic presidential nomination, according to a new Axios-Generation Lab poll.\n\nThe progressive Democrat, who hasn't yet been sworn into office, has 22% support among college students who identify as Democrats, independents or \"other party.\" He's ahead of former Vice President Harris (18%) and California Gov. Gavin Ne",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10040,
-      "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-      "date": "Mon, 21 Dec 2026 09:02:39 -0500",
-      "source": "NPR News",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 10,
-      "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10041,
-      "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
-      "date": "Mon, 21 Dec 2026 07:10:21 -0500",
-      "source": "NPR News",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 15,
-      "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
-      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10042,
-      "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
-      "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
-      "date": "Mon, 21 Dec 2026 07:00:25 -0500",
-      "source": "NPR News",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 10,
-      "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10043,
-      "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-      "date": "Mon, 21 Dec 2026 05:00:00 -0500",
-      "source": "NPR News",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 10,
-      "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10044,
-      "title": "Ex-prince Andrew tells court balaclava-clad man seemed like ‘hostile threat’",
-      "url": "https://www.scmp.com/news/world/europe/article/3378895/ex-prince-andrew-tells-court-balaclava-clad-man-seemed-hostile-threat",
-      "date": "Mon, 21 Dec 2026 14:38:41 +0000",
-      "source": "South China Morning Post",
-      "sourceType": "geopolitical",
-      "region": "europe",
-      "step": 10,
-      "summary": "Former prince Andrew Mountbatten-Windsor said a man he saw sprinting towards him in a balaclava seemed like a “hostile threat”, as he gave evidence in court on Monday.\nIn a very rare appearance for a British royal in a UK court, Andrew gave testimony via video-link at the trial of Alex Jenkinson.\nThe disgraced royal dressed in a suit and open neck shirt told Westminster Magistrates’ Court in centr",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10045,
-      "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
-      "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
-      "date": "Mon, 21 Dec 2026 14:35:27 +0000",
-      "source": "South China Morning Post",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 2,
-      "summary": "A 48-hour deadline for firms to report data breaches is necessary to ensure people are alerted to artificial intelligence-powered cyberattacks in the “shortest possible time”, a senior Hong Kong official has said, defending a proposed privacy law overhaul.\nAmid an ongoing wave of cyberattacks locally, with authorities estimating that more than 7.5 million records have been compromised over the pas",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10046,
-      "title": "Japan eyes deterrence and nuclear submarines, but its defence overhaul faces limits",
-      "url": "https://www.scmp.com/news/china/diplomacy/article/3378852/japan-eyes-deterrence-and-nuclear-submarines-its-defence-overhaul-faces-limits",
-      "date": "Mon, 21 Dec 2026 14:00:08 +0000",
-      "source": "South China Morning Post",
-      "sourceType": "geopolitical",
-      "region": "japan",
-      "step": 1,
-      "summary": "Japan’s cabinet approved sweeping revisions to its three core security documents on Friday, greenlighting a surge in defence spending, long-range strike capabilities and a target year to decide on nuclear-powered submarines.\nAt the same time, Tokyo shelved a controversial proposal to add emergency exceptions to its decades-old non-nuclear pledge.\nAnalysts said the overhaul deepened Japan’s shift t",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10047,
-      "title": "Hong Kong offers up to HK$5 million in funding to primary schools that merge",
-      "url": "https://www.scmp.com/news/hong-kong/education/article/3378888/hong-kong-offers-hk5-million-funding-primary-schools-merge",
-      "date": "Mon, 21 Dec 2026 13:23:03 +0000",
-      "source": "South China Morning Post",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 3,
-      "summary": "Hong Kong education authorities will offer up to HK$5 million (US$641,025) in funding to primary schools that join a new merger plan allowing two or more government-aided and semi-private institutions to combine.\nThe Education Bureau announced details of the scheme, which could take effect as early as September 2028, on Monday.\nDeputy Secretary for Education Ida Lee Bik-sai said in a blog post tha",
-      "dalioConnection": "Auto-tagged to Step 3. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10048,
-      "title": " Japan chip-gear stocks fall on worries over U.S. export curbs ",
-      "url": "https://www.japantimes.co.jp/business/2026/12/21/japan-chip-gear-stocks-us-curbs/",
-      "date": "Mon, 21 Dec 2026 20:51:00 +0900",
-      "source": "Japan Times",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 6,
-      "summary": "Shares of Tokyo Electron and Kokusai Electric, chip equipment makers with high exposure to China, fell as much as 2.1% and 6.6%, respectively.",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10049,
-      "title": " GSDF member arrested for allegedly assaulting hotel worker ",
-      "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/gsdf-member-arrest-hotel-assault/",
-      "date": "Mon, 21 Dec 2026 20:19:00 +0900",
-      "source": "Japan Times",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 10,
-      "summary": "Toshiaki Watanabe allegedly hit the 34-year-old male part-time worker on the head, face and abdomen several times.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10050,
-      "title": " Kelp harvester in Hokkaido works to keep the industry running ",
-      "url": "https://www.japantimes.co.jp/news/2026/12/21/japan/society/hokkaido-kelp-fishing-tradition/",
-      "date": "Mon, 21 Dec 2026 17:53:00 +0900",
-      "source": "Japan Times",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 10,
-      "summary": "Amid changes in the marine environment and a worker shortage, a young worker is trying to pass the region's tradition to the next generation.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10051,
-      "title": " Hawk vs. hawk is the defense fight Japan needs ",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/21/japan/defense-fight-japan-needs/",
-      "date": "Mon, 21 Dec 2026 17:51:00 +0900",
-      "source": "Japan Times",
-      "sourceType": "geopolitical",
-      "region": "japan",
-      "step": 10,
-      "summary": "Pacifist Japan, long content to rely on U.S. protection, is at last becoming like every other democracy, forced to balance ambition and its books.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10052,
-      "title": "Show HN: I Am Alive, hacking the memory layer frontier models hold on you",
-      "url": "https://i-am-alive.pages.dev/prologue.html",
-      "date": "2026-12-21",
-      "source": "Pages.dev",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 14,
-      "summary": "Article URL: https://i-am-alive.pages.dev/prologue\nComments URL: https://news.ycombinator.com/item?id=50990209\nPoints: 1\n# Comments: 0",
-      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10053,
-      "title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100",
-      "url": "https://www.zerohedge.com/markets/futures-extend-ai-rebound-googles-gemini-helium-wows-anthropic-stumbles-nasdaq-100",
-      "date": "2026-12-21",
-      "source": "Zerohedge.com",
-      "sourceType": "news",
-      "region": "us",
-      "step": 2,
-      "summary": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100\n\n US futures are higher as last week's violent AI rebound rolls into the holiday-shortened week, led by Alphabet after rave early reviews of Google's new Gemini Heliu…",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10054,
-      "title": "Gold Prices Fall for Second Consecutive Week as Federal Reserve Signals Further Rate Increases",
-      "url": "https://www.naturalnews.com/2026-12-21-gold-fall-second-week-federal-reserve-rate-increases.html",
-      "date": "2026-12-21",
-      "source": "Naturalnews.com",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 13,
-      "summary": "Gold prices fell by more than 1% on Friday, Dec. 18, and were on track for their second consecutive weekly drop, as a stronger dollar and Treasury yields weighed on the metal, with a hawkish U.S. Federal Reserve interest rate outlook keeping investors cautiou…",
-      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10055,
-      "title": "'Bound By Necessity': Why Iran And The Taliban Are Drawing Closer",
-      "url": "https://www.rferl.org/a/iran-afghanistan-taliban-drawing-closer/33925032.html",
-      "date": "2026-12-21",
-      "source": "Radio Free Europe/ Radio Liberty",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 8,
-      "summary": "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by the two countries' shared international isolation.",
-      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10056,
-      "title": "'It got heated': Trump's Cabinet clashes in Mar-a-Lago blowup",
-      "url": "https://www.rawstory.com/donald-trump-mar-a-lago-2678802564/",
-      "date": "2026-12-21",
-      "source": "Raw Story",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 1,
-      "summary": "President Donald Trump called his top economic and foreign policy officials to a last-minute meeting at Mar-a-Lago on Friday as a cabinet feud over the Nvidia scandal spilled into the open, and a new report shows the session quickly turned tense.Commerce Secr…",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10057,
-      "title": "The Reasons to Hate Jensen Huang Don’t Have Much to Do with China",
-      "url": "https://newrepublic.com/article/218864/reasons-hate-jensen-huang-dont-much-china",
-      "date": "2026-12-21",
-      "source": "The New Republic",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 8,
-      "summary": "This year was shaping up to be the best one yet for Jensen Huang. Nvidia—where he commanded some 60 direct reports—had grown from supplying graphics processing units for video games into one of the world’s most valuable companies, reaching, by early October, …",
-      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10058,
-      "title": "Howard Lutnick Has Flamed Out as Trump’s Mini-Me",
-      "url": "https://www.thenation.com/article/economy/howard-lutnick-nvidia-scandal-senate-banking-committee/",
-      "date": "2026-12-21",
-      "source": "Thenation.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 8,
-      "summary": "Elizabeth Spiers\n\n\n\nThe commerce secretary's Senate Banking Committee testimony showed that, like his boss, he has no interest in doing his job, and blames everyone else for his own incompetence.\r\n\n\r\n\n\nThe post Howard Lutnick Has Flamed Out as Trump’s Mini-Me…",
-      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10059,
-      "title": "In Hollywood, Neurodivergence Becomes a Big-Tech Main Character",
-      "url": "https://www.thecut.com/article/neurodivergence-is-a-main-character-in-2026s-big-tech-media.html",
-      "date": "2026-12-21",
-      "source": "The Cut",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 2,
-      "summary": "Autistic stereotypes in Artificial, The Altruists, and the public conversation surrounding You Can See Everything distract from Silicon Valley’s real problem.",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10060,
-      "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-      "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-      "date": "2026-12-21",
-      "source": "CNBC",
-      "sourceType": "news",
-      "region": "global",
-      "step": 2,
-      "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure.",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10061,
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "date": "2026-12-21",
-      "source": "Wired",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 2,
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10062,
-      "title": "The Mystery Firm Behind a Record $6.3 Billion Heist at Binance",
-      "url": "https://www.insurancejournal.com/news/international/2026/12/21/896612.htm",
-      "date": "2026-12-21",
-      "source": "Insurance Journal",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 2,
-      "summary": "In mid-October, just weeks before hackers stole $6.3 billion from the crypto exchange Binance, a little-known startup called CITA Lab published advice on how companies could strengthen their defenses against cyberattacks. The subject was “penetration tests,” …",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10063,
-      "title": "From ‘Sell America’ fears to a dollar rally: What has changed?",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar",
-      "date": "2026-12-14",
-      "source": "Bloomberg",
-      "sourceType": "news",
-      "region": "us",
-      "step": 13,
-      "summary": "The US dollar is entering a new year stronger, as the AI boom, higher interest rates and investor demand fuel Wall Street’s bullish outlook into 2027 and beyond.",
-      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10064,
-      "title": "Cracks in AI stocks weaken Wall Street’s once-reliable carry trade",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-25/stocks-meltdown-spills-into-unlikely-market-sinking-carry-trade",
-      "date": "2026-11-26",
-      "source": "Bloomberg",
-      "sourceType": "news",
-      "region": "global",
-      "step": 13,
-      "summary": "Rising market volatility, shifting interest-rate expectations and political shocks are prompting global money managers to reassess currency investment strategies",
-      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10065,
-      "title": "As US gets ready to vote today on new laws to restrict China's access to advanced AI chips; Beijing’s foreign ministry issues a 'warning'; says: We will take resolute measures to firmly …",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/as-us-gets-ready-to-vote-today-on-new-laws-to-restrict-chinas-access-to-advanced-ai-chips-beijings-foreign-ministry-issues-a-warning-says-we-will-take-resolute-measures-to-firmly-/articleshow/136923702.cms",
-      "date": "2026-12-21",
-      "source": "The Times of India",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 6,
-      "summary": "As US lawmakers prepared to vote on controls over advanced AI chip exports, China warned it could retaliate. The bill would require semiconductor tracking and restrict countries producing equipment containing US AI chips. Lawmakers raised concerns about diver…",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10066,
-      "title": "House to take up bill aimed at tightening AI export controls",
-      "url": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-      "date": "2026-12-21",
-      "source": "CBS News",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 4,
-      "summary": "A trio of bills had wide bipartisan support and passed without objection early Sunday during an overnight session as senators wrapped up their work for the year.",
-      "dalioConnection": "Auto-tagged to Step 4. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10067,
-      "title": "CNBC-TV18 Exclusive: SpiceJet takeover bidder explains his ₹29,400-crore revival plan - CNBC TV18",
-      "url": "https://www.cnbctv18.com/business/aviation/cnbc-tv18-exclusive-spicejet-takeover-bidder-explains-his-rs29400-crore-revival-plan-20058338.htm",
-      "date": "2026-12-21",
-      "source": "CNBCTV18",
-      "sourceType": "news",
-      "region": "global",
-      "step": 11,
-      "summary": "Laxmi Prasad Palaypu tells CNBC-TV18 that the proposed acquisition is fully funded, explains why he wants ₹3,000 crore in repayable government support and says investor details will be disclosed later.",
-      "dalioConnection": "Auto-tagged to Step 11. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10068,
-      "title": "From a Tobacco Barn to the Geopolitical Frontline: Tungco CEO on Keeping a Critical Metal at Home",
-      "url": "https://biztoc.com/x/1753e7d5a4a7e942",
-      "date": "2026-12-21",
-      "source": "Biztoc.com",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 6,
-      "summary": "Tungco CEO Cliff Nance discusses China's tungsten export controls, U.S. recycling capacity and plans to process more scrap domestically.",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10069,
-      "title": "Value of Irish exports to Arab region rises 9%",
-      "url": "https://www.irishexaminer.com/business/companies/arid-41953051.html",
-      "date": "2026-12-21",
-      "source": "Irish Examiner",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 6,
-      "summary": "Exports to the Arab region between January and September grew to €2.48bn",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10070,
-      "title": "95% of CEOs expect AI transformation - Teneo survey",
-      "url": "https://www.rte.ie/news/business/2026/1221/1603665-teneos-vision-2027-ceo-and-investor-outlook-survey/",
-      "date": "2026-12-21",
-      "source": "RTE",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 2,
-      "summary": "A new survey reveals that global chief executives believe 2027 will be a turning point for artificial intelligence, as companies move beyond experimentation and begin to embed AI more deeply into how they operate, compete and grow.",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10071,
-      "title": "Analysts Introduce New Metric to Assess Oil Fundamentals",
-      "url": "https://www.rigzone.com/news/analysts_introduce_new_metric_to_assess_oil_fundamentals-21-dec-2026-185361-article/",
-      "date": "2026-12-21",
-      "source": "Rigzone",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 16,
-      "summary": "Rystad Energy revealed that it has introduced a new analytical metric to assess oil market fundamentals.",
-      "dalioConnection": "Auto-tagged to Step 16. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10072,
-      "title": "Show HN: AI Data Brokerage",
-      "url": "https://tyne.one/ai-data-brokerage",
-      "date": "2026-12-21",
-      "source": "Tyne.one",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 12,
-      "summary": "Main Street Wealth is the exclusive AI Data Brokerage vendor on tyne.one. Sell-Side AI Data Brokerage Service for Operating Businesses.",
-      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10073,
-      "title": "George replaces Cowell at Aston Martin",
-      "url": "http://www.pitpass.com/84436/George-replaces-Cowell-at-Aston-Martin",
-      "date": "2026-12-21",
-      "source": "pitpass.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 12,
-      "summary": "Aston Martin has announced that David George is to replace Andy Cowell who will leave the team at the end of December.",
-      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10074,
-      "title": "Ricchezza Coin (RICZ) Lists on Biconomy, Bringing Privacy Transfers and Encrypted Wallet Chat to Global Traders",
-      "url": "https://zycrypto.com/press-release/ricchezza-coin-ricz-trading-debut-biconomy/",
-      "date": "2026-12-21",
-      "source": "ZyCrypto",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 12,
-      "summary": "Ricchezza Coin begins trading on Biconomy, bringing a privacy Layer-1 with selective auditability and encrypted wallet messaging, with more listings planned.",
-      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10075,
-      "title": "How wealthy investors use stock-market volatility to save on taxes",
-      "url": "https://biztoc.com/x/39f59bbfdae9e60e",
-      "date": "2026-12-21",
-      "source": "Biztoc.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 8,
-      "summary": "A version of this article appeared in CNBC's Inside Wealth newsletter, a weekly guide to the high-net-worth investor and consumer. Sign up to receive future editions straight to your inbox.\nVolatility in the stock market may have a silver lining for wealthy i…",
-      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10076,
-      "title": "Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging",
-      "url": "https://dailyhodl.com/2026/12/21/ricchezza-coin-ricz-announces-global-trading-debut-on-biconomy-with-privacy-and-encrypted-wallet-messaging/",
-      "date": "2026-12-21",
-      "source": "The Daily Hodl",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 12,
-      "summary": "Panama City, Panama, 21st December 2026, Chainwire\nThe post Ricchezza Coin (RICZ) Announces Global Trading Debut on Biconomy with Privacy and Encrypted Wallet Messaging appeared first on The Daily Hodl.",
-      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10077,
-      "title": "Why are Iran's top universities slipping in the rankings?",
-      "url": "https://www.dw.com/en/why-are-irans-top-universities-slipping-in-the-rankings/a-80270011",
-      "date": "2026-12-21",
-      "source": "DW (English)",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 3,
-      "summary": "The work of Iranian academics and the achievements of their students abroad have long served as a powerful propaganda point for the regime. But with Iran's future on hold, its universities are falling behind.",
-      "dalioConnection": "Auto-tagged to Step 3. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10078,
-      "title": "Deadly shooting rocks Beirut after mass anti-government rally (VIDEO)",
-      "url": "https://rt-english.com/news/650392-beirut-hezbollah-rally-deadly-shooting/",
-      "date": "2026-12-21",
-      "source": "Rt-english.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 15,
-      "summary": "One person has been killed after tens of thousands rallied against the Lebanese government’s efforts to disarm Hezbollah in Lebanon Read Full Article at RT.com",
-      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10079,
-      "title": "Almost all Brits are not optimistic about our future when it comes to AI — but can't really agree on why",
-      "url": "https://www.techradar.com/pro/almost-all-brits-are-not-optimistic-about-our-future-when-it-comes-to-ai-but-cant-really-agree-on-why",
-      "date": "2026-12-21",
-      "source": "TechRadar",
-      "sourceType": "geopolitical",
-      "region": "europe",
-      "step": 15,
-      "summary": "While UK citizens don't necessarily agree with the UK's AI plans, they still support restrictions on foreign-owned AI.",
-      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10080,
-      "title": "RI Govt verifies 276 homes damaged in Papua unrest",
-      "url": "https://en.antaranews.com/news/450920/ri-govt-verifies-276-homes-damaged-in-papua-unrest",
-      "date": "2026-12-21",
-      "source": "Antaranews.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 15,
-      "summary": "Indonesia's Ministry of Housing and Settlements has verified 276 of 579 homes damaged in unrest across Papua in early December as the government prepares ...",
-      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10081,
-      "title": "RI Govt plans 2,200 homes for Highland Papua in 2027",
-      "url": "https://en.antaranews.com/news/450917/ri-govt-plans-2200-homes-for-highland-papua-in-2027",
-      "date": "2026-12-21",
-      "source": "Antaranews.com",
-      "sourceType": "geopolitical",
-      "region": "global",
-      "step": 1,
-      "summary": "A total of 2,200 homes will be built in Highland Papua in 2027, including 2,000 for residents and 200 for tribal chiefs, following a directive from President ...",
-      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "newsapi"
-      ]
-    },
-    {
-      "id": 10082,
-      "title": "UK government borrows less than expected in November",
-      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-      "date": "",
-      "source": "BBC Business",
-      "sourceType": "geopolitical",
-      "region": "europe",
-      "step": 10,
-      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10083,
-      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "date": "",
-      "source": "BBC Business",
-      "sourceType": "geopolitical",
-      "region": "china",
-      "step": 6,
-      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10084,
-      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-      "date": "",
-      "source": "BBC Business",
-      "sourceType": "geopolitical",
-      "region": "europe",
-      "step": 10,
-      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10085,
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-      "date": "",
-      "source": "BBC Business",
-      "sourceType": "geopolitical",
-      "region": "us",
-      "step": 10,
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10086,
-      "title": "Chip stocks fall after House passes bill tightening AI export controls",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "date": "",
-      "source": "CNBC Markets",
-      "sourceType": "news",
-      "region": "china",
-      "step": 6,
-      "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10087,
-      "title": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
-      "url": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-      "date": "",
-      "source": "CNBC Markets",
-      "sourceType": "news",
-      "region": "us",
-      "step": 10,
-      "summary": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10088,
-      "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "url": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "date": "",
-      "source": "CNBC Markets",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10089,
-      "title": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
-      "url": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
-      "date": "",
-      "source": "CNBC Markets",
-      "sourceType": "news",
-      "region": "global",
-      "step": 2,
-      "summary": "Following a barrage of cyber scares late in the year, the two leading AI model companies stepped up their pace of model releases.",
-      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10090,
-      "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-      "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-      "date": "",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10091,
-      "title": "Nvidia and ASML’s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "date": "",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "china",
-      "step": 6,
-      "summary": "Semiconductor stocks are slumping Tuesday in premarket trade in the wake of the House following the Senate in passing export-restriction laws, though analysts say China may wait before retaliating.",
-      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10092,
-      "title": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
-      "url": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-      "date": "",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "Recent history shows investors often diversify their fund flows to international markets in January,  before rediscovering a predilection for U.S stocks thereafter.",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
-    {
-      "id": 10093,
-      "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
-      "url": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
-      "date": "",
-      "source": "MarketWatch",
-      "sourceType": "news",
-      "region": "global",
-      "step": 10,
-      "summary": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
-      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
-      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
-      "watch": "Monitor follow-on developments.",
-      "tags": [
-        "auto-fetched",
-        "rss"
-      ]
-    },
     {
       "id": 10094,
       "title": "Slide Insurance: An Emerging Compounder Hidden Inside A Florida Property Insurer",
@@ -8996,6 +7718,1284 @@
       "step": 10,
       "summary": "Japan's largest securities house halted much of Laser's trading after the unit lost millions of dollars on wrong-way bets last year.",
       "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10523,
+      "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "date": "2026-12-28",
+      "source": "CNBC",
+      "sourceType": "news",
+      "region": "us",
+      "step": 14,
+      "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10524,
+      "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "url": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
+      "date": "2026-12-28",
+      "source": "Decrypt",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 14,
+      "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year.",
+      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10525,
+      "title": "Cuba strike clouds $50K BTC price outlook: Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/cuba-strike-btc-price-three-things-bitcoin-this-week",
+      "date": "2026-12-28",
+      "source": "Cointelegraph",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 14,
+      "summary": "Bitcoin retreated from two-week highs as traders weighed US military strikes on Cuba and the transfer of $1.66 billion in Bitcoin from Mt. Gox-linked wallets.",
+      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10526,
+      "title": "The Warsh Way Is Right for Today",
+      "url": "https://www.project-syndicate.org/commentary/kevin-warsh-ending-forward-guidance-appropriate-for-heightened-uncertainty-by-desmond-lachman-2026-12",
+      "date": "2026-12-28",
+      "source": "Project Syndicate",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 14,
+      "summary": "If there were ever a time for the US Federal Reserve to be humble, it is now. By committing to bring inflation back to the Fed’s 2% target while also recognizing the futility of offering forward guidance, Fed Chair Kevin Warsh has adopted the right approach f…",
+      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10527,
+      "title": "Trump calls Fed the 'biggest' US enemy over China or Russia",
+      "url": "https://www.channelnewsasia.com/world/trump-calls-fed-biggest-us-enemy-over-china-or-russia-6738676",
+      "date": "2026-12-28",
+      "source": "CNA",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 1,
+      "summary": "NEW YORK: President Donald Trump asserted on Sunday (Dec 27) that the Federal Reserve was the country's \"most dangerous enemy,\" imploring the US central bank to lower interest rates once again.\"The Federal Reserve, not China, Russia, or anyone else, is our Co…",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10528,
+      "title": "Trump Names America's \"Most Dangerous Enemy\", And He Picked The Man Who Runs It",
+      "url": "https://www.zerohedge.com/political/trump-names-americas-most-dangerous-enemy-and-he-picked-man-who-runs-it",
+      "date": "2026-12-28",
+      "source": "Zerohedge.com",
+      "sourceType": "news",
+      "region": "china",
+      "step": 1,
+      "summary": "Trump Names America's \"Most Dangerous Enemy\", And He Picked The Man Who Runs It\n\n President Trump on Sunday called the Federal Reserve \"our Country's biggest and most dangerous enemy,\" ranking it ahead of China and Russia because it keeps raising interest rat…",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10529,
+      "title": "3 US Defense Stocks With Federal Revenue That Could Hold Up Better",
+      "url": "https://biztoc.com/x/d03d45542bfd6fe0",
+      "date": "2026-12-27",
+      "source": "Biztoc.com",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 13,
+      "summary": "Markets are wrestling with a US$40.8b national debt pile, rising Treasury yields and the prospect of tighter Fed policy, yet defense and homeland security contractors still sit close to the flow of federal dollars. That mix of pressure and priority can punish…",
+      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10530,
+      "title": "Subsidizing renewables from China makes ratepayers pay twice",
+      "url": "https://wattsupwiththat.com/2026/12/27/subsidizing-renewables-from-china-makes-ratepayers-pay-twice/",
+      "date": "2026-12-27",
+      "source": "Wattsupwiththat.com",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 13,
+      "summary": "So taxpayers pay once at the Treasury and again on their monthly bills.\nThe post Subsidizing renewables from China makes ratepayers pay twice appeared first on Watts Up With That?.",
+      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10531,
+      "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
+      "url": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
+      "date": "2026-12-27",
+      "source": "Fox News",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 13,
+      "summary": "Washington spent $1.05 trillion on net interest in fiscal 2026, outpacing national defense, as the $40.8 trillion debt reshapes the federal budget.",
+      "dalioConnection": "Auto-tagged to Step 13. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10532,
+      "title": "US-Cuba relations: Nearly seven decades of tensions",
+      "url": "https://www.voanews.com/a/us-cuba-relations-nearly-seven-decades-of-tensions/8240866.html",
+      "date": "2026-12-28",
+      "source": "VOA News",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 8,
+      "summary": "The United States launched the military surgical strikes against targets in Cuba on Monday, December 28, 2026. U.S. and Cuba have been in standoff for nearly seven decades.",
+      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10533,
+      "title": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs",
+      "url": "https://www.zerohedge.com/markets/futures-slide-dollar-jumps-trump-bombs-cuba-and-waves-through-china-chip-curbs",
+      "date": "2026-12-28",
+      "source": "Zerohedge.com",
+      "sourceType": "news",
+      "region": "china",
+      "step": 8,
+      "summary": "Futures Slide, Dollar Jumps As Trump Bombs Cuba And Waves Through China Chip Curbs\n\n US futures are lower as the final trading week of the year opens with a double dose of Trump: the US launched an overnight airstrike on a naval shipyard in Havana which offic…",
+      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10534,
+      "title": "20 forecasters on 2027: No recession, more AI layoffs, the ‘death’ of PR, and other surprising predictions for the year ahead",
+      "url": "https://fortune.com/2026/12/28/2027-predictions-ceos-inner-trump-ai-spending-boom-jensen-huang-recession/",
+      "date": "2026-12-28",
+      "source": "Fortune",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 8,
+      "summary": "Nobody sees a recession coming.",
+      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10535,
+      "title": "17-State Cyberattack Wave Hits Systems as Apollo’s Rowan Warns of Insurer Collapses in 2027",
+      "url": "https://activistpost.com/17-state-cyberattack-wave-hits-systems-as-apollos-rowan-warns-of-insurer-collapses-in-2027/",
+      "date": "2026-12-28",
+      "source": "Activistpost.com",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 8,
+      "summary": "Cyberattacks Attacks that an official described as AI-driven have hit unemployment systems in at least 17 states since Dec. 4, with claims in the names of dead people and changes to bank details. At least seven states took portals offline. The Labor Departmen…",
+      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10536,
+      "title": "Oracles of Wall Street: The top market calls of 2026, and what to watch for in 2027",
+      "url": "https://www.businessinsider.com/oracles-of-wall-street-top-stock-market-predictions-sp500-2026-12",
+      "date": "2026-12-28",
+      "source": "Business Insider",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 8,
+      "summary": "From the Jensen Huang saga to Fed rate hikes to the Iran War, here are the Wall Street experts to who called the biggest market events in 2026.",
+      "dalioConnection": "Auto-tagged to Step 8. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10537,
+      "title": "AI Chatbots Gave Dangerous Medical Advice in 83% of Tests in New Study of Sycophancy vs. Reality",
+      "url": "https://www.jezebel.com/ai-chatbots-bad-medical-advice-dangerous-new-study-harvard-sycophancy-user-patient-resistance",
+      "date": "2026-12-28",
+      "source": "Jezebel",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 2,
+      "summary": "Essentially, as soon as patients offered any resistance to science, the chatbots started giving dangerous advice instead.",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10538,
+      "title": "Scientists did WHAT? 17 innovations that made 2026 a little stranger (VIDEOS, PHOTOS)",
+      "url": "https://rt-english.com/news/650272-weird-scientific-inventions-2026/",
+      "date": "2026-12-28",
+      "source": "Rt-english.com",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "From booze-busting pills to edible robots and cyborg cockroaches, RT looks at the weirdest scientific innovations to make headlines in 2026 Read Full Article at RT.com",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10539,
+      "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027",
+      "url": "https://www.foxnews.com/health/cancer-survival-hits-70-experts-spotlight-5-shifts-coming-2027",
+      "date": "2026-12-28",
+      "source": "Fox News",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "As U.S. five-year cancer survival hits 70%, City of Hope researchers highlight six 2027 breakthroughs, from AI and remote surgery to cancer vaccines and gene editing.",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10540,
+      "title": "16 tech trends to watch in 2027, according to VCs",
+      "url": "https://www.businessinsider.com/tech-trends-to-watch-2027-vc-predictions-2026-12",
+      "date": "2026-12-28",
+      "source": "Business Insider",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "Investors are betting that Silicon Valley will have a new vanity metric to obsess over.",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10541,
+      "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV — even dry DUV scanners could theoretically do the job, though overlay limits and yields loom large",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+      "date": "2026-12-28",
+      "source": "Tom's Hardware UK",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "Huawei could use 6X multipatterning and immersion DUV scanners to develop 1.4nm-class-like nodes without EUV lithography. Could do the same with dry ArF scanners, says analyst.",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10542,
+      "title": "The Top 5 Semiconductor Stories of 2026",
+      "url": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+      "date": "2026-12-28",
+      "source": "Ieee.org",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "I saw a lot of presentations on new semiconductor R&D this year. As you might expect, most of them had something to do with AI. As a technology sector, AI makes a lot of demands on semiconductors—more and weirder memory, chips wholly dedicated to its structur…",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10543,
+      "title": "US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week",
+      "url": "https://biztoc.com/x/dc920e484fdcb505",
+      "date": "2026-12-28",
+      "source": "Biztoc.com",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 1,
+      "summary": "U.S. stock futures fell in pre-market trading on Monday after the U.S. strike on Cuba added to geopolitical concerns.\n- President Donald Trump's comments over the weekend on the U.S.'s new chip export law revived uncertainty around semiconductor exports.\n- Bi…",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10544,
+      "title": "China warns of countermeasures over proposed US AI chip restrictions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions",
+      "date": "2026-12-28",
+      "source": "Al Jazeera English",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 6,
+      "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
+      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10545,
+      "title": "Trump calls Taiwan part of China, and is met with pushback by the island",
+      "url": "https://www.nbcnews.com/world/asia/trump-calls-taiwan-part-china-ai-chips-export-controls-rcna616707",
+      "date": "2026-12-28",
+      "source": "NBC News",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 1,
+      "summary": "HONG KONG — President Donald Trump referred to Taiwan as part of China in a social media post, seemingly contradicting longtime U.S. policy on the Beijing-claimed island.",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10546,
+      "title": "Will household expenses rise in 2027? 5 factors to watch, including crude oil prices, food inflation and RBI policy",
+      "url": "https://www.livemint.com/money/personal-finance/will-household-expenses-rise-in-2027-5-factors-to-watch-including-crude-oil-prices-food-inflation-and-rbi-policy-11798468722750.html",
+      "date": "2026-12-28",
+      "source": "Livemint",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 14,
+      "summary": "Household expenses in 2027 could depend on five key factors: crude oil prices, food inflation, monsoon conditions, RBI policy and the 8th Pay Commission. Here is how these developments could affect household budgets, borrowing costs and purchasing power.",
+      "dalioConnection": "Auto-tagged to Step 14. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10547,
+      "title": "Collection from capital gain tax crossed ₹2 lakh cr in FY26 for second successive years",
+      "url": "https://www.thehindubusinessline.com/economy/collection-from-capital-gain-tax-crossed-2-lakh-cr-in-fy26-for-second-successive-years/article71865668.ece",
+      "date": "2026-12-28",
+      "source": "BusinessLine",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 16,
+      "summary": "Capital gain tax collection in FY26 hit over ₹2 lakh crore for the second year, with long-term gains above ₹1.81 lakh crore and evolving policy debate.",
+      "dalioConnection": "Auto-tagged to Step 16. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10548,
+      "title": "US, China factor in India’s trade",
+      "url": "https://www.thehindubusinessline.com/opinion/us-china-factor-in-indias-trade/article71865543.ece",
+      "date": "2026-12-28",
+      "source": "BusinessLine",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 16,
+      "summary": "pincer effect.Supply-side dependence on China reinforces India’s vulnerabilities to demand-side disruptions in the US",
+      "dalioConnection": "Auto-tagged to Step 16. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10549,
+      "title": "Ajay Singh offers to step down as SpiceJet staff storm airline headquarters",
+      "url": "https://www.business-standard.com/industry/aviation/ajay-singh-offers-to-step-down-as-spicejet-staff-storm-airline-headquarters-126122801088_1.html",
+      "date": "2026-12-28",
+      "source": "Business Standard",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 16,
+      "summary": "SpiceJet CMD Ajay Singh said he was willing to step down to help attract investors, while employees stormed the airline's headquarters over unpaid salaries and funding delays",
+      "dalioConnection": "Auto-tagged to Step 16. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10550,
+      "title": "Cuba strikes and a China chip export ban are threatening to crush the year-end rally",
+      "url": "https://biztoc.com/x/32a86e2f2ca41d46",
+      "date": "2026-12-28",
+      "source": "Biztoc.com",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 6,
+      "summary": "Investors have spent the past several weeks celebrating a market rally. Now comes the inevitable reality check before the calendar turns to 2027.\nEnter the return of geopolitical risk to stocks!\nLet's start with Cuba. The Trump administration has carried out …",
+      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10551,
+      "title": "The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support",
+      "url": "https://arxiv.org/abs/2612.44923",
+      "date": "2026-12-28",
+      "source": "Arxiv.org",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 12,
+      "summary": "There is great interest recently in world models, specifically, the ways in which intelligent systems represent the external world and use that representation to reason, plan, act and affect real environments. Tolman's seminal cognitive map had the same inten…",
+      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10552,
+      "title": "‘I’ve been doing this 45 years and I have seen it all’: Suze Orman warns small landlords off this housing market, even if they’re paying cash",
+      "url": "https://fortune.com/2026/12/28/suze-orman-second-property-income-small-landlords-mortgage-rates/",
+      "date": "2026-12-28",
+      "source": "Fortune",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 12,
+      "summary": "A $300,000 rental bought with 20% down loses about $314 a month at today’s rates. Orman told Fortune that paying cash doesn’t fix the bigger risk: a tenant who can’t pay.",
+      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10553,
+      "title": "Cholendra denies ties with Inam as charge sheet details alleged judicial manipulation",
+      "url": "https://english.khabarhub.com/2026/28/581318/",
+      "date": "2026-12-28",
+      "source": "Khabarhub.com",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 12,
+      "summary": "KATHMANDU: Former Chief Justice Cholendra Shumsher Rana and Inam Sapkota, both accused in a money laundering, fraud and Nepal Rastra Bank Act case, have given contradictory statements to investigators regarding their relationship and alleged involvement in at…",
+      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10554,
+      "title": "10 sci-fi books from 2026 that could become the next big streaming adaptation",
+      "url": "https://winteriscoming.net/2026-sci-fi-books-become-next-big-streaming-adaptation",
+      "date": "2026-12-28",
+      "source": "Winter is Coming",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 12,
+      "summary": "Could these 10 sci-fi books be the next big streaming hits? Here are the 2026 releases we would love to see adapted.",
+      "dalioConnection": "Auto-tagged to Step 12. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10555,
+      "title": "US strikes: Trump administration is daring Cuba to react",
+      "url": "https://www.irishtimes.com/world/americas/2026/12/28/us-strikes-trump-administration-is-daring-cuba-to-react/",
+      "date": "2026-12-28",
+      "source": "The Irish Times",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 1,
+      "summary": "Attack is a sign that the US president will double down on his aggressive foreign policy as he enters the lame duck era of his final term",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10556,
+      "title": "Hasina denied entry into Bangladesh, vows to ‘try again and again’",
+      "url": "https://www.thehindubusinessline.com/news/world/hasina-denied-entry-into-bangladesh-vows-to-try-again-and-again/article71864471.ece",
+      "date": "2026-12-28",
+      "source": "BusinessLine",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 15,
+      "summary": "Hasina’s attempted return from India ended in an about-turn at Petrapole after Bangladesh authorities denied her entry",
+      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10557,
+      "title": "Glimmer of hope for Manchester United amid fan protests",
+      "url": "https://www.aljazeera.com/sports/2026/12/28/glimmer-of-hope-for-manchester-united-amid-fan-protests",
+      "date": "2026-12-28",
+      "source": "Al Jazeera English",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 15,
+      "summary": "Protest groups have called for Manchester United fans worldwide to boycott sponsors of the English Premier League club.",
+      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10558,
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions",
+      "date": "2026-12-28",
+      "source": "Al Jazeera English",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 15,
+      "summary": "Governments can and must go beyond taxing the rich and investing in social services.",
+      "dalioConnection": "Auto-tagged to Step 15. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10559,
+      "title": "Humans really need to get busy — plummeting birth rates put race on path to extinction",
+      "url": "https://nypost.com/2026/12/27/opinion/humans-really-need-to-get-busy-plummeting-birth-rates-put-race-on-path-to-extinction/",
+      "date": "2026-12-28",
+      "source": "New York Post",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 9,
+      "summary": "South Korea saw its fertility rate crash to 0.76 children per woman by 2023, marking a massive demographic reversal.",
+      "dalioConnection": "Auto-tagged to Step 9. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10560,
+      "title": "2027: Can we make it a year of electricity?",
+      "url": "https://punchng.com/2027-can-we-make-it-a-year-of-electricity/",
+      "date": "2026-12-28",
+      "source": "The Punch",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 18,
+      "summary": "A columnist urges an electricity revolution in Nigeria in 2027, citing low per capita consumption and a 35,000MW target against current output below 10,000\n\nRead More: https://punchng.com/2027-can-we-make-it-a-year-of-electricity/",
+      "dalioConnection": "Auto-tagged to Step 18. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "newsapi"
+      ]
+    },
+    {
+      "id": 10561,
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+      "date": "",
+      "source": "BBC Business",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 10,
+      "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10562,
+      "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+      "url": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
+      "date": "",
+      "source": "CNBC Markets",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "Starbucks plans to test new food in 2027, with pizza-inspired bites, bakery items and breakfast sandwich updates on the list.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10563,
+      "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+      "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+      "date": "",
+      "source": "CNBC Markets",
+      "sourceType": "news",
+      "region": "us",
+      "step": 10,
+      "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10564,
+      "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "date": "",
+      "source": "CNBC Markets",
+      "sourceType": "news",
+      "region": "us",
+      "step": 10,
+      "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10565,
+      "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+      "date": "",
+      "source": "CNBC Markets",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "Grantor-retained annuity trusts let investors pass stock gains to heirs with little or no gift tax.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10566,
+      "title": "Gold could bottom well before the Fed stops raising rates — if it hasn’t already",
+      "url": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
+      "date": "",
+      "source": "MarketWatch",
+      "sourceType": "news",
+      "region": "global",
+      "step": 6,
+      "summary": "The November low of $3,426 an ounce for gold is “the most important technical reference point” in determining whether gold has already bottomed.",
+      "dalioConnection": "Auto-tagged to Step 6. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10567,
+      "title": "Moneymaxxing in the new year",
+      "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+      "date": "",
+      "source": "MarketWatch",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in 2027.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10568,
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "date": "",
+      "source": "MarketWatch",
+      "sourceType": "news",
+      "region": "us",
+      "step": 10,
+      "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10569,
+      "title": "Here’s how to get your spark back at work in the new year",
+      "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "date": "",
+      "source": "MarketWatch",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "U.S. worker engagement fell to 29% this year — the lowest it’s been since 2011.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10570,
+      "title": "Alibaba: Building A Stronger Foundation At A Depressed Valuation",
+      "url": "https://seekingalpha.com/article/4980832-alibaba-building-a-stronger-foundation-at-a-depressed-valuation?source=feed_all_articles",
+      "date": "",
+      "source": "Seeking Alpha",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10571,
+      "title": "Hudson Pacific Properties: Progress, But Refinancing Wall Makes This A Hold (Rating Downgrade)",
+      "url": "https://seekingalpha.com/article/4980831-hudson-pacific-properties-progress-but-refinancing-wall-makes-this-a-hold?source=feed_all_articles",
+      "date": "",
+      "source": "Seeking Alpha",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10572,
+      "title": "Ermenegildo Zegna: A Luxury Valuation Without Luxury Returns",
+      "url": "https://seekingalpha.com/article/4980829-ermenegildo-zegna-a-luxury-valuation-without-luxury-returns?source=feed_all_articles",
+      "date": "",
+      "source": "Seeking Alpha",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10573,
+      "title": "FIGS: Still Attractive After A Nearly 100% Rally",
+      "url": "https://seekingalpha.com/article/4980828-figs-still-attractive-after-a-nearly-100-percent-rally?source=feed_all_articles",
+      "date": "",
+      "source": "Seeking Alpha",
+      "sourceType": "news",
+      "region": "global",
+      "step": 10,
+      "summary": "",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10574,
+      "title": "Set Asides Needed to Achieve Retirement Income Levels",
+      "url": "https://www.realclearmarkets.com/retirement-personal-finance/links/set-asides-needed-to-achieve-retirement-income-levels-2026-12-29",
+      "date": "",
+      "source": "RealClearMarkets",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 10,
+      "summary": "Geoff Williams, U.S. News \n Here's a look at how much you need to set aside for retirement to generate enough interest to live on.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10575,
+      "title": "Dem Aim For $25 Min Wage Would Make U.S. Less Affordable",
+      "url": "https://www.realclearmarkets.com/jobs-wages/links/dem-aim-for-25-min-wage-would-make-us-less-affordable-2026-12-29",
+      "date": "",
+      "source": "RealClearMarkets",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 7,
+      "summary": "Editorial, Examiner \n Washington, D.C., Mayor-elect Janeese Lewis George, a longtime member of the Democratic Socialists of America, opposes the district’s $25 minimum wage ballot initiative...",
+      "dalioConnection": "Auto-tagged to Step 7. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10576,
+      "title": "I Was a Self-Driving Skeptic. Then I Took a Cyber Cab",
+      "url": "https://www.realclearmarkets.com/technology/links/i-was-a-self-driving-skeptic-then-i-took-a-cyber-cab-2026-12-29",
+      "date": "",
+      "source": "RealClearMarkets",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 2,
+      "summary": "Nicole Russell, USA TODAY \n As a kid, I envisioned families flying around in cars, like \"The Jetsons.\" Instead, the future seems to be a spitting contest between artificial intelligence companies...",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10577,
+      "title": "Lots of John Galt AI Brains, Not Enough Galts",
+      "url": "https://www.realclearmarkets.com/artificial-intelligence/links/lots-of-john-galt-ai-brains-not-enough-galts-2026-12-29",
+      "date": "",
+      "source": "RealClearMarkets",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 10,
+      "summary": "Wayne Crews, Competitive Enterprise \n What if, even in 2027 and beyond, we continue to ignore the political failures of the administrative state, recklessly creating new regulatory agencies rather...",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10578,
+      "title": "Democrats' Supreme Court reform push gains midterm momentum",
+      "url": "https://www.axios.com/2026/12/29/supreme-court-reform-democrats-congress",
+      "date": "",
+      "source": "Axios",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 1,
+      "summary": "Democrats' return to power in Congress is breathing new life into a yearslong campaign to rein in the Supreme Court.\nThe big picture: Public confidence in the court has cratered, yet it's continued to amass power for itself and the White House while Congress has ceded regulatory clout. Now, incoming leadership on the Hill is signaling change — and plans to erect new fences around the justices.\n\nIt",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10579,
+      "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+      "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change",
+      "date": "",
+      "source": "Axios",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 1,
+      "summary": "President Trump ordered the first-ever U.S. missile strike on Cuba for many reasons, but one stands above the rest: Because he could.\n\n\"The president remembered a year ago when he did Venezuela and wanted that feeling again,\" said a confidant who spoke with the president. \"He got a taste for blood. His blood is up.\"\n\nWhy it matters: Trump's decision to attack drone-storage facilities in Havana put",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10580,
+      "title": "Shapiro faces the left in first big 2028 test",
+      "url": "https://www.axios.com/2026/12/29/josh-shapiro-minimum-wage-2028-pennsylvania",
+      "date": "",
+      "source": "Axios",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 1,
+      "summary": "Pennsylvania Gov. Josh Shapiro is feeling unfamiliar pressure in his push for a legislative win that would help him gear up for a likely presidential bid: Doubling the state's minimum wage to $15 an hour.\nWhy it matters: Democrats' newfound trifecta in Harrisburg gives Shapiro the chance to build a more robust record to run on in 2028 after years of facing deadlock with a divided legislature. But ",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10581,
+      "title": "Five key questions the market faces in 2027",
+      "url": "https://www.axios.com/2026/12/29/stocks-5-key-questions-2027",
+      "date": "",
+      "source": "Axios",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 2,
+      "summary": "Illustration: Sarah Grillo/Axios\nStocks endured a wobbly 2026 as uncertainty crept into the AI trade.\nThe big picture: Plenty of unanswered questions await next year. Here are five of the biggest ones:\n\n1. Can the AI investment boom continue?\nData: U.S. Bureau of Economic Analysis. FRED; Chart: Matt Phillips/Axios\nTech investment has ballooned to more than 5% of GDP, with money pouring into data c",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10582,
+      "title": "U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down",
+      "url": "https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code",
+      "date": "",
+      "source": "NPR News",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 10,
+      "summary": "Trump defended the strikes on Cuba as Havana vowed defiance and Cuban Americans expressed mixed reactions. And, U.S. crime is down for a fourth consecutive year. Researchers examine what's working.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10583,
+      "title": "U.N. Security Council to hold emergency meeting on Trump's Cuba attack",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+      "date": "",
+      "source": "NPR News",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 10,
+      "summary": "U.S. strikes against Cuba drew widespread condemnation and the action has divided opinion on Capitol Hill.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10584,
+      "title": "In Memoriam 2026: The Musicians We Lost",
+      "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+      "date": "",
+      "source": "NPR News",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 10,
+      "summary": "Music imprints on us through the people who make it, and the effect lingers after they are gone. We remember the singers, songwriters, instrumentalists and others the world of music lost in 2026.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10585,
+      "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+      "date": "",
+      "source": "NPR News",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 1,
+      "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10586,
+      "title": "Over 5,700 migrants died trying to reach Spain in 2026, aid group says",
+      "url": "https://www.scmp.com/news/world/europe/article/3379711/over-5700-migrants-died-trying-reach-spain-2026-aid-group-says",
+      "date": "",
+      "source": "South China Morning Post",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 10,
+      "summary": "More than 5,700 migrants died trying to reach Spain this year, almost double the figure for 2025 as deaths on the Atlantic route from Gambia soared, a Spanish migration rights group said on Tuesday.\nCaminando Fronteras (Walking Borders) said the journey from west Africa to the Canary Islands accounted for most of the 5,735 victims it recorded until December 15, up from 3,090 last year.\nOf the 3,89",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10587,
+      "title": "US strikes could leave Cuba leaning on China, but Beijing unlikely to take up arms",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3379692/us-strikes-could-leave-cuba-leaning-china-beijing-unlikely-take-arms",
+      "date": "",
+      "source": "South China Morning Post",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 1,
+      "summary": "US military strikes and Washington’s blockade on Cuba’s economy could push Havana to seek a wider mix of civilian and emergency support from China, but Beijing is expected to respond through diplomacy and humanitarian channels rather than direct military involvement, according to analysts.\nUS President Donald Trump said on Monday that American forces had conducted a “precision strike” targeting Cu",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10588,
+      "title": "MiniMax overhauls cybersecurity after AI systems repeatedly breach its defences",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3379695/minimax-overhauls-cybersecurity-after-ai-systems-repeatedly-breach-its-defences",
+      "date": "",
+      "source": "South China Morning Post",
+      "sourceType": "geopolitical",
+      "region": "china",
+      "step": 2,
+      "summary": "Chinese artificial intelligence developer MiniMax has overhauled its cybersecurity infrastructure after internal tests showed that AI systems were capable of repeatedly penetrating its defences, the company said on Monday.\nIn a post on WeChat, the Shanghai-based company said its simulations of automated AI-powered cyberattacks demonstrated “penetration speed far exceeding expectations”, with its s",
+      "dalioConnection": "Auto-tagged to Step 2. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10589,
+      "title": "New helipad at Queen Mary Hospital could save time for critically ill patients",
+      "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379705/new-helipad-queen-mary-hospital-will-help-save-time-critically-ill-patients",
+      "date": "",
+      "source": "South China Morning Post",
+      "sourceType": "geopolitical",
+      "region": "us",
+      "step": 10,
+      "summary": "A rooftop helipad at the new clinical block of Hong Kong’s Queen Mary Hospital could cut travel times for emergency patients from outlying islands by at least a third, with the service expected to start in the third quarter of 2027.\nAhead of the new block’s opening next month, safety checks have also been in the spotlight, with the hospital revealing that all 28 lifts are operating smoothly and sa",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10590,
+      "title": " Japan’s land-based salmon farming dream challenged by a cash crunch ",
+      "url": "https://www.japantimes.co.jp/business/2026/12/29/japan-salmon-dream-cash-crunch/",
+      "date": "",
+      "source": "Japan Times",
+      "sourceType": "geopolitical",
+      "region": "japan",
+      "step": 10,
+      "summary": "Around the world, commercial-scale indoor salmon farming has yet to show it can generate sustained profits.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10591,
+      "title": " Experts warn against kids’ excessive smartphone use during winter break ",
+      "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/society/children-winter-break-excessive-smartphone/",
+      "date": "",
+      "source": "Japan Times",
+      "sourceType": "geopolitical",
+      "region": "global",
+      "step": 3,
+      "summary": "\"Prolonged use of smartphones and tablets hinders children's brain development,\" said Ryuta Kawashima, professor of brain science at Tohoku University.",
+      "dalioConnection": "Auto-tagged to Step 3. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10592,
+      "title": " Strategists downplay yen intervention risk despite weakness ",
+      "url": "https://www.japantimes.co.jp/business/2026/12/29/markets/strategists-downplay-yen-risk/",
+      "date": "",
+      "source": "Japan Times",
+      "sourceType": "geopolitical",
+      "region": "japan",
+      "step": 10,
+      "summary": "The Japanese currency fell as much as 0.6% to ¥162.91 per dollar on Monday, its weakest since touching a year-to-date low of ¥163.99 in July.",
+      "dalioConnection": "Auto-tagged to Step 10. Review needed for Dalio context.",
+      "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
+      "watch": "Monitor follow-on developments.",
+      "tags": [
+        "auto-fetched",
+        "rss"
+      ]
+    },
+    {
+      "id": 10593,
+      "title": " Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes ",
+      "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/",
+      "date": "",
+      "source": "Japan Times",
+      "sourceType": "geopolitical",
+      "region": "japan",
+      "step": 1,
+      "summary": "Tokyo has emphasized its respect for international law, but has not addressed the legality of the attack ordered by U.S. President Donald Trump.",
+      "dalioConnection": "Auto-tagged to Step 1. Review needed for Dalio context.",
       "thesisConnection": "Auto-generated. Please review and add capital flow thesis context.",
       "watch": "Monitor follow-on developments.",
       "tags": [
